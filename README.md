@@ -8,7 +8,7 @@
 - 📬 [Email](mailto:rishabhgoel.dtu@gmail.com)  
 - 💼 [LinkedIn](https://www.linkedin.com/in/rishabhgoel-dtu/)  
 - 🌍 [Website/Portfolio](#) _(Coming soon)_  
-- 🧠 [LeetCode](https://leetcode.com/gini_1405) | [Codeforces](https://codeforces.com/sensei_)
+- 🧠 [LeetCode](https://leetcode.com/gini_1405) | [Codeforces](https://codeforces.com/profile/sensei_)
 
 ---
 
