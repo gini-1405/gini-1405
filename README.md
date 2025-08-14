@@ -5,8 +5,8 @@
 🚀 Future entrepreneur in the **automobile and IT sectors**
 ---
 
-- 📬 [Email](mailto:rishabhgoel.dtu@gmail.com)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/rishabhgoel-dtu/)  
+- 📬 [Email](mailto:reeshabhgoel@gmail.com)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/rishabh-goel-816a07160/)  
 - 🌍 [Website/Portfolio](#) _(Coming soon)_  
 - 🧠 [LeetCode](https://leetcode.com/gini_1405) | [Codeforces](https://codeforces.com/profile/sensei_)
 
